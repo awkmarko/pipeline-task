@@ -1,7 +1,6 @@
-# MDS Data Engineer – Python Task
+# Data Engineer – Python Task
 
-This repository contains a Python implementation of the data engineering task
-for MDS Informatički inženjering.
+This repository contains a Python implementation of the data engineering task.
 
 The solution focuses on clean system modeling, concurrency, testability,
 and extensibility using **pure Python** and standard libraries only.
@@ -94,8 +93,8 @@ The project is dockerized to allow easy and reproducible testing.
 ```bash
 Build and run:
 
-docker build -t mds-task .
-docker run mds-task
+docker build -t pipeline-task .
+docker run pipeline-task
 ```
 The container runs the test suite by default.
 
